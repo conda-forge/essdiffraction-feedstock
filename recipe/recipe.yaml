@@ -1,6 +1,6 @@
 context:
   name: essdiffraction
-  version: "26.11.0"
+  version: "26.12.0"
   python_min: "3.12"
 
 package:
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/essdiffraction-${{ version }}.tar.gz
-  sha256: 8ac9dbdd07f205da98bac77abb44ab54d059ae3ecd81480106e6b8ee7c6cb9d7
+  sha256: 87f15ed6e96213cfc49ee2d85bbbc077b3cfc417f39c8f51ef148b1d54c3118c
 
 build:
   number: 0
@@ -26,7 +26,7 @@ requirements:
     - python >=${{ python_min }}
     - dask-core >=2022.1.0
     - python-graphviz >=0.20
-    - essreduce >=26.11.1
+    - essreduce >=26.12.0
     - mcstastox >=0.0.11
     - numpy >=2
     - plopp >=26.5.0
